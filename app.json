@@ -2,7 +2,7 @@
   "expo": {
     "name": "Luche",
     "slug": "luche-rn",
-    "version": "1.0.16",
+    "version": "1.0.17",
     "orientation": "portrait",
     "icon": "./assets/images/luche-app-icon.png",
     "scheme": "luche",
@@ -16,7 +16,7 @@
         "CFBundleDisplayName": "Luche",
         "ITSAppUsesNonExemptEncryption": false
       },
-      "buildNumber": "51"
+      "buildNumber": "52"
     },
     "android": {
       "package": "ai.getferal.luche",
@@ -31,7 +31,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "android.permission.SYSTEM_ALERT_WINDOW"
       ],
-      "versionCode": 51
+      "versionCode": 52
     },
     "web": {
       "output": "static",
