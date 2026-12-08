@@ -3,6 +3,7 @@
   "buildNumber": 46,
   "sourceHash": "b5c5d7d19fae2ae27182d518383f313e5d1b6bdd1cb753ebb6ad28e504fe50de",
   "platforms": [
-    "android"
+    "android",
+    "ios"
   ]
 }
