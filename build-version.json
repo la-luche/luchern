@@ -1,9 +1,8 @@
 {
-  "version": "1.0.11",
-  "buildNumber": 46,
-  "sourceHash": "b5c5d7d19fae2ae27182d518383f313e5d1b6bdd1cb753ebb6ad28e504fe50de",
+  "version": "1.0.12",
+  "buildNumber": 47,
+  "sourceHash": "88ab77ff0c3ea770d5f5f6bfaffba061f9bcd49d3c50b38a894675c282617603",
   "platforms": [
-    "android",
-    "ios"
+    "android"
   ]
 }
